@@ -1,0 +1,6 @@
+# Copy to config.local and fill in. config.local is gitignored.
+TELEGRAM_BOT_TOKEN=replace-with-bot-token
+TELEGRAM_CHAT_ID=replace-with-chat-id
+# Optional overrides (defaults shown):
+# POLL_INTERVAL_SECONDS=300
+# WINDOW_DAYS=30

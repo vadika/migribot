@@ -1,0 +1,15 @@
+# Secrets — never commit
+config.local
+*.local
+.env
+extension/config.js
+
+# Runtime state
+state.json
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

@@ -1,0 +1,10 @@
+{
+  "availabilities": [
+    {"office": 0, "resource": 0, "startTimestamp": "2026-08-19T09:00:00.000Z"},
+    {"office": 0, "resource": 0, "startTimestamp": "2026-08-19T09:30:00.000Z"},
+    {"office": 0, "resource": 0, "startTimestamp": "2026-08-19T10:00:00.000Z"},
+    {"office": 0, "resource": 0, "startTimestamp": "2026-08-21T07:00:00.000Z"},
+    {"office": 0, "resource": 0, "startTimestamp": "2026-08-21T09:00:00.000Z"},
+    {"office": 0, "resource": 0, "startTimestamp": "2026-08-24T06:30:00.000Z"}
+  ]
+}

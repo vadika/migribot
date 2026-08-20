@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "migribot watcher",
+  "version": "1.0.0",
+  "description": "Polls the Migri/Vihta booking API from a real browser and sends Telegram alerts for free Tampere permanent-residence family slots within 30 days.",
+  "content_scripts": [
+    {
+      "matches": ["https://migri.vihta.com/public/migri/*"],
+      "js": ["config.js", "watcher.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": { "service_worker": "bg.js" },
+  "host_permissions": [
+    "https://migri.vihta.com/*",
+    "https://api.telegram.org/*"
+  ],
+  "permissions": ["storage"]
+}
